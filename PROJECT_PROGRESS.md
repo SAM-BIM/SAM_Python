@@ -1,5 +1,14 @@
 # Project Progress - SAM_Python (2026-Q4)
 
+## Q4 release merged into master (SAM_Python#11) - 2026-12-29
+
+- **PR/status:** [SAM_Python#11](https://github.com/SAM-BIM/SAM_Python/pull/11) merged into `master` at `a701a8379d293b5e74d7f73473cdf6e57b3446b3` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`d1c6459cce19a2cddd6c4b8cede80b035fb2906a`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Python/actions/runs/52560307908).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 AGENTS.md progress-file correction closeout - 2026-10-12
 
 - SAM-BIM/SAM_Python#9 merged as `91cdb66d35d93240a421cd04b7eee817693d1737` (merge commit pinned to approved head `23e5984adffdafe243adcbf1c32eba710a7996dc`; base `sow/2026-Q4` `204ce2f9b3416b5ea5f4050fd9758f4011c4ccd1`; validated content `2b7aa475ff86f50dad6bcd0fa5d7181dd0ac19a2`). Owner-approved 2026-10-12.
